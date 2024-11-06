@@ -1,5 +1,4 @@
-#FastBinding vs AsyncFastBinding (Filling....) 1.1.3
-
+(Filling....) 1.1.3
 > FastBinding, AsyncFastBinding, CommonBinding, AsyncCommonBinding,
 OneWayFastBinding, AsyncOneWayFastBinding, OneWayCommonBinding, AsyncOneWayCommonBinding
 
