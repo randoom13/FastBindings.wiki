@@ -105,9 +105,11 @@ public class MainWindowViewModel  : <ParentClass>, IPropertyAccessor
 [Sources]
 ----------
 Property Sources allows to use one or simultaneously few objects and devider between sources ;
-It supports not only familiar same dot notation from ViewModels (Outgoing.Notification.Message), but framework properties and events.
+It supports not only familiar same dot notation from ViewModels 
+(Outgoing.Notification.Message), but framework properties and events.
 P.S. Without forward or back converter target will be interact only with first source in list
-P.S. NOW, FOR VIEW MODEL WITH FAMILIAR DOT NATION, THE USER CAN ALSO USE THE FOLLOWING FORMAT : < Outgoing.Notification.SetHeight( >, WHICH
+P.S. NOW, FOR VIEW MODEL WITH FAMILIAR DOT NATION, THE USER CAN ALSO USE THE FOLLOWING FORMAT
+ : < Outgoing.Notification.SetHeight( >, WHICH
 WILL ATTEMPT TO INVOKE METHOD SetHeight
 
 Formats for framework classes in Sources:
