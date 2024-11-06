@@ -23,6 +23,7 @@ Example
 
 
 IDEA
+
 One of the bottlenecks where WPF application loses performance is in the bindings.
 Unfortunatelly binding access to ViewModel properties through reflection. The existing
 mechanism is a monolith that is closed for changes from outside. It can be improved
