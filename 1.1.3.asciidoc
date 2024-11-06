@@ -36,7 +36,7 @@ if access to ViewModel properties is done directly, for example, through some co
   }
 ```
 
-REQUIREMENTS
+REQUIREMENTS (for FastBindings)
 ------------------------------------------------------------------------------------------------
 To use new FastBinding we need to implement described contract in ViewModel.
 Or use class CommonViewModel<T> as parent for ViewModel, if it is possible, or implement it like
