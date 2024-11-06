@@ -1,7 +1,7 @@
 #FastBinding vs AsyncFastBinding (Filling....) 1.1.3
 
 > FastBinding, AsyncFastBinding, CommonBinding, AsyncCommonBinding,
-OneWayFastBinding, AsyncOneWayFastBinding, OneWayCommonBinding, AsyncOneWayCommonBinding <
+OneWayFastBinding, AsyncOneWayFastBinding, OneWayCommonBinding, AsyncOneWayCommonBinding
 
 - Common - use cached tree expressions without implementing IAccessProperties
 - Async - works asynchronously and can operate with Task<?> property.
