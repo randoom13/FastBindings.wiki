@@ -173,6 +173,7 @@ Examples:
 ```
 
 #FIXED
+It will work
 ```xml
 <Label>
 <Label.Background>
