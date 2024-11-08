@@ -7,13 +7,13 @@ One of the bottlenecks where WPF application loses performance is in the binding
 Unfortunatelly binding access to ViewModel properties through reflection. The existing 
 mechanism is a monolith that is closed for changes from outside. It can be improved 
 if access to ViewModel properties is done directly, for example, through some contract:
- ```xml
+
   interface IAccessProperties
  {
    object GetProperty(string name);
    void SetProperty(string name, object value);
  }
-```
+
 
 REQUIREMENTS
 ------------------------------------------------------------------------------------------------
