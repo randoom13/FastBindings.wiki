@@ -46,9 +46,9 @@ it is done in CommonViewModel<T>. Under the hood CommonViewModel works with prop
 -----------
 1) The most effective way
 --
-**If you do not plan to implement IAccessProperties in the future, 
+If you do not plan to implement IAccessProperties in the future, 
 I recommend using -Common- Bindings. 
-Under the hood, they use cached tree expressions that work in the same way as the code in 2-3 below.**
+Under the hood, they use cached tree expressions that work in the same way as the code in 2-3 below.
 ```xml 
    using FastBindings.Common;
    public class MainWindowViewModelV2 : BaseViewModel
@@ -108,8 +108,8 @@ Property Sources allows to use one or simultaneously few objects and devider bet
 It supports not only familiar same dot notation from ViewModels 
 (Outgoing.Notification.Message), but framework properties and events.
 P.S. Without forward or back converter target will be interact only with first source in list
-<u>P.S. NOW, FOR VIEW MODEL WITH FAMILIAR DOT NATION, THE USER CAN ALSO USE THE FOLLOWING FORMAT
- : < Outgoing.Notification.SetHeight( >, WHICH WILL ATTEMPT TO INVOKE METHOD SetHeight</u>
+P.S. NOW, FOR VIEW MODEL WITH FAMILIAR DOT NATION, THE USER CAN ALSO USE THE FOLLOWING FORMAT
+ : < Outgoing.Notification.SetHeight( >, WHICH WILL ATTEMPT TO INVOKE METHOD SetHeight
 
 Formats for framework classes in Sources:
 ```xml
