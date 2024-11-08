@@ -7,13 +7,13 @@ One of the bottlenecks where WPF application loses performance is in the binding
 Unfortunatelly binding access to ViewModel properties through reflection. The existing 
 mechanism is a monolith that is closed for changes from outside. It can be improved 
 if access to ViewModel properties is done directly, for example, through some contract:
- 
+ ```xml
   interface IAccessProperties
  {
    object GetProperty(string name);
    void SetProperty(string name, object value);
  }
-
+```
 
 REQUIREMENTS
 ------------------------------------------------------------------------------------------------
@@ -25,7 +25,7 @@ it is done in CommonViewModel<T>. Under the hood CommonViewModel works with prop
 -----------
 1) The most effective way
 --
-
+```xml
  using FastBindings.Common;
  public class MainWindowViewModelV2 : BaseViewModel
  {
@@ -51,6 +51,7 @@ it is done in CommonViewModel<T>. Under the hood CommonViewModel works with prop
          }
      }
  }
+```
 --------
 2) Simple and fast way
 --
@@ -59,7 +60,7 @@ public class MainWindowViewModel : CommonBaseViewModel<MainWindowViewModel>{ ...
 -----------
 3) If the parent class already exists
 --
-
+```xml
 using FastBindings.Common;
 using FastBindings.Interfaces;
 public class MainWindowViewModel  : <ParentClass>, IPropertyAccessor
@@ -78,7 +79,7 @@ public class MainWindowViewModel  : <ParentClass>, IPropertyAccessor
         _holder.SetProperty(propertyName, value);
     }
 }
-
+```
 [Sources]
 ----------
 Property Sources allows to use one or simultaneously few objects and devider between sources ;
@@ -86,21 +87,21 @@ It supports not only familiar from ViewModels long paths (Outgoing.Notification.
 P.S. Without forward or back converter target will be interact only with first source in list
 
 Formats for framework classes in Sources:
-
+```xml
 $[[control_name].dependencyProperty(event)] — control on the target level
 $[[ancsestorType/ancestorsLevel].dependencyProperty(event)] — parent control above target
 $[[this].dependencyProperty(event)] — target itself
-
+```
 [DataSourcePath]
 ------------------
 By default for ViewModel we using DataSource from target element.
 DataSourcePath property allows us to use DataSource from another place
 
 Formats:
-
+```xml
 <control_name> (panel)- on the target level
 <ancsestorType/ancestorsLevel>(ListBox/1)— parent control above
-
+```
 [Converter], [ConverterPath], [ConverterName]
 ------------------------------------------
 Now converter can be both at StaticResources level (property Converter) and at ViewModel level 
@@ -133,11 +134,12 @@ If viewModel property returns Exception, WPF will use this value instead
 p/s ASYNC FAST BINDING works asynchronously and can operate with Task<?> viewModel property.
 
 Examples:
+```
 <TextBox Text="{custom:FastBinding Mod.MyProperty;MyProperty1;$[[RRR].ActualWidth], CacheStrategy=Simple,
           ConverterName=Test, ConverterPath=Mod}" />
                 <TextBlock Text="{custom:FastBinding Mod.MyProperty;MyProperty2;$[[ListBox/1].ActualWidth], CacheStrategy=Simple,ConverterName=Test, ConverterPath=Mod}" />
 <TextBox Text="{custom:AsyncFastBinding Mod.Test, NotificationName =UU, NotificationPath=Mod}" /> 
-
+```
 ---------------------------------
 NEXT RELEASE
 ---------------------------------
