@@ -108,8 +108,8 @@ Property Sources allows to use one or simultaneously few objects and devider bet
 It supports not only familiar same dot notation from ViewModels 
 (Outgoing.Notification.Message), but framework properties and events.
 P.S. Without forward or back converter target will be interact only with first source in list
-P.S. NOW, FOR VIEW MODEL WITH FAMILIAR DOT NATION, THE USER CAN ALSO USE THE FOLLOWING FORMAT
- : < Outgoing.Notification.SetHeight( >, WHICH WILL ATTEMPT TO INVOKE METHOD SetHeight
+<u>P.S. NOW, FOR VIEW MODEL WITH FAMILIAR DOT NATION, THE USER CAN ALSO USE THE FOLLOWING FORMAT
+ : < Outgoing.Notification.SetHeight( >, WHICH WILL ATTEMPT TO INVOKE METHOD SetHeight</u>
 
 Formats for framework classes in Sources:
 ```xml
