@@ -171,3 +171,12 @@ Examples:
                 <TextBlock Text="{custom:FastBinding Mod.MyProperty;MyProperty2;$[[ListBox/1].ActualWidth], CacheStrategy=Simple,ConverterName=Test, ConverterPath=Mod}" />
 <TextBox Text="{custom:AsyncFastBinding Mod.Test, NotificationName =UU, NotificationPath=Mod}" />
 ```
+
+#FIXED
+```xml
+<Label>
+<Label.Background>
+<SolidColorBrush Color={custom:CommonBinding Color}/>
+</Label.Background>
+</Label>
+```
