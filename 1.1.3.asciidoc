@@ -1,5 +1,3 @@
-(Filling....) 1.1.3
-
 > FastBinding, AsyncFastBinding, CommonBinding, AsyncCommonBinding,
 OneWayFastBinding, AsyncOneWayFastBinding, OneWayCommonBinding, AsyncOneWayCommonBinding
 
@@ -147,8 +145,8 @@ P/S Using a converter guarantees that you can receive any exceptions that the Vi
 
 [CacheStrategy]
 -----------------
-Property CacheStrategy. It is option to improve efficiency during interaction with ViewModels.
-None
+Property CacheStrategy. It is option to improve efficiency during interaction with ViewModels.  
+None  
 Simple. If user uses few bindings from one ViewModel property(no long form),
 during update this property it will be read only once
 
