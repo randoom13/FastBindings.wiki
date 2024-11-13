@@ -116,7 +116,15 @@ $[[ancsestorType/ancestorsLevel].dependencyProperty(event)][optional] — parent
 $[[this].dependencyProperty(event)][optional] — target itself
 ```
 p/s For event binding returns result as EventInfoArgs.
-
+```xml
+  public class EventInfoArgs
+    {
+        public WeakReference SenderWeakRef 
+        public object? EventArgs
+        public long Ticks (DateTime.UtcNow.Ticks)
+        public string? EventName
+    }
+```
 optional - An additional optional field that helps get/set values with using 
 the same dot notation as for accessing ViewModel properties.
 ```xml
