@@ -85,7 +85,7 @@ using FastBindings.Common;
 using FastBindings.Interfaces;
 public class MainWindowViewModel  : <ParentClass>, IPropertyAccessor
 {
-    	private PropertyHolder<MainWindowViewModel> _holder;
+    private PropertyHolder<MainWindowViewModel> _holder;
     public MainWindowViewModel()
     {
         _holder = new PropertyHolder<MainWindowViewModel>();
