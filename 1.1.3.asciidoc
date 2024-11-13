@@ -119,10 +119,10 @@ p/s For event binding returns result as EventInfoArgs.
 ```xml
   public class EventInfoArgs
     {
-        public WeakReference SenderWeakRef 
-        public object? EventArgs
-        public long Ticks (DateTime.UtcNow.Ticks)
-        public string? EventName
+        public WeakReference SenderWeakRef { get; }
+        public object? EventArgs { get; }
+        public long Ticks (DateTime.UtcNow.Ticks){ get; }
+        public string? EventName { get; }
     }
 ```
 optional - An additional optional field that helps get/set values with using 
@@ -175,6 +175,15 @@ public interface INotificationFilter (-Async- + -Common-)
     {
         Task NotifyAsync(NotificationArgs args);
     }
+public class NotificationArgs 
+    {
+        public object? Target { get; }
+        public object? Source { get; }
+        public string? Name { get; }
+        public bool Handled { get; set; } = false;
+
+        public bool IsUpdating { get;  }
+}
 ```
 
 [FallbackValue]
