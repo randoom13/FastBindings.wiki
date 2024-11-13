@@ -1,4 +1,4 @@
-> FastBinding, AsyncFastBinding, CommonBinding, AsyncCommonBinding,
+> FastBinding, AsyncFastBinding, CommonBinding, AsyncCommonBinding,  
 OneWayFastBinding, AsyncOneWayFastBinding, OneWayCommonBinding, AsyncOneWayCommonBinding
 
 - Common - use cached tree expressions without implementing IAccessProperties
@@ -165,6 +165,17 @@ NotificationFilter (from Source to Target, Target to Source)
 Now it allows us to skip update from Source to Target, Target to Source.
 [NotificationPath] - path to ViewModel with implemented INotificationFilter
 For AsyncBinding we receive events not only before and after the update.
+```xml
+public interface INotificationFilter (-Async- + -Common-)
+    {
+        void Notify(NotificationArgs args); 
+    }
+
+    public interface IAsyncNotificationFilter (-Async-)
+    {
+        Task NotifyAsync(NotificationArgs args);
+    }
+```
 
 [FallbackValue]
 --------------------
